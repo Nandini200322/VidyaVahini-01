@@ -1,0 +1,36 @@
+{
+  "rules": {
+    "schools": {
+      ".read": true,
+      ".write": true
+    },
+    "routes": {
+      ".read": true,
+      ".write": true
+    },
+    "students": {
+      ".read": true,
+      ".write": true
+    },
+    "users": {
+      ".read": true,
+      ".write": true
+    },
+    "parents": {
+      ".read": true,
+      ".write": true
+    },
+    "alerts": {
+      ".read": true,
+      ".write": true
+    },
+    "safeReachLogs": {
+      ".read": true,
+      ".write": true
+    },
+    "breakdownLogs": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}

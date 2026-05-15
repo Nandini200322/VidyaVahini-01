@@ -1,0 +1,7 @@
+<resources>
+    <color name="primary_navy">#16324F</color>
+    <color name="safety_green">#247A4D</color>
+    <color name="alert_red">#B3261E</color>
+    <color name="gold">#B98222</color>
+    <color name="background">#F7F9FB</color>
+</resources>

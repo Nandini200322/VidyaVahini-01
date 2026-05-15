@@ -1,0 +1,159 @@
+{
+  "schools": {
+    "school_demo_001": {
+      "name": "Demo Government School",
+      "city": "Demo City"
+    }
+  },
+  "routes": {
+    "route_101": {
+      "schoolId": "school_demo_001",
+      "routeNumber": "101",
+      "routeName": "Rural Block A to Government College",
+      "destination": "Government College Campus",
+      "lastPing": {
+        "landmarkId": "stop_0",
+        "landmarkName": "Rural Block A",
+        "timestamp": 0,
+        "pingedBy": "System seed",
+        "source": "seed"
+      },
+      "isBreakdown": false,
+      "breakdownMessage": "",
+      "landmarks": {
+        "stop_0": {
+          "name": "Rural Block A",
+          "order": 0,
+          "minutesFromStart": 0,
+          "latitude": 12.9711,
+          "longitude": 77.594
+        },
+        "stop_1": {
+          "name": "Panchayat Office",
+          "order": 1,
+          "minutesFromStart": 8,
+          "latitude": 12.9752,
+          "longitude": 77.5968
+        },
+        "stop_2": {
+          "name": "Main Market Junction",
+          "order": 2,
+          "minutesFromStart": 15,
+          "latitude": 12.979,
+          "longitude": 77.6005
+        },
+        "stop_3": {
+          "name": "Temple Road",
+          "order": 3,
+          "minutesFromStart": 22,
+          "latitude": 12.9843,
+          "longitude": 77.6042
+        },
+        "stop_4": {
+          "name": "Government College Campus",
+          "order": 4,
+          "minutesFromStart": 35,
+          "latitude": 12.991,
+          "longitude": 77.6105
+        }
+      }
+    },
+    "route_102": {
+      "schoolId": "school_demo_001",
+      "routeNumber": "102",
+      "routeName": "Village Nagar to High School",
+      "destination": "High School Gate",
+      "lastPing": {
+        "landmarkId": "stop_0",
+        "landmarkName": "Village Nagar Bus Stand",
+        "timestamp": 0,
+        "pingedBy": "System seed",
+        "source": "seed"
+      },
+      "isBreakdown": false,
+      "breakdownMessage": "",
+      "landmarks": {
+        "stop_0": {
+          "name": "Village Nagar Bus Stand",
+          "order": 0,
+          "minutesFromStart": 0,
+          "latitude": 12.931,
+          "longitude": 77.554
+        },
+        "stop_1": {
+          "name": "Dairy Farm Cross",
+          "order": 1,
+          "minutesFromStart": 10,
+          "latitude": 12.9368,
+          "longitude": 77.5592
+        },
+        "stop_2": {
+          "name": "Water Tank Junction",
+          "order": 2,
+          "minutesFromStart": 18,
+          "latitude": 12.9425,
+          "longitude": 77.5655
+        },
+        "stop_3": {
+          "name": "High School Gate",
+          "order": 3,
+          "minutesFromStart": 28,
+          "latitude": 12.9502,
+          "longitude": 77.571
+        }
+      }
+    },
+    "route_203": {
+      "schoolId": "school_demo_001",
+      "routeNumber": "203",
+      "routeName": "Lake Road to Polytechnic",
+      "destination": "Polytechnic Main Gate",
+      "lastPing": {
+        "landmarkId": "stop_0",
+        "landmarkName": "Lake Road",
+        "timestamp": 0,
+        "pingedBy": "System seed",
+        "source": "seed"
+      },
+      "isBreakdown": false,
+      "breakdownMessage": "",
+      "landmarks": {
+        "stop_0": {
+          "name": "Lake Road",
+          "order": 0,
+          "minutesFromStart": 0,
+          "latitude": 13.0112,
+          "longitude": 77.631
+        },
+        "stop_1": {
+          "name": "Primary Health Centre",
+          "order": 1,
+          "minutesFromStart": 7,
+          "latitude": 13.016,
+          "longitude": 77.6364
+        },
+        "stop_2": {
+          "name": "Old Banyan Circle",
+          "order": 2,
+          "minutesFromStart": 14,
+          "latitude": 13.0206,
+          "longitude": 77.6401
+        },
+        "stop_3": {
+          "name": "Railway Crossing",
+          "order": 3,
+          "minutesFromStart": 25,
+          "latitude": 13.0275,
+          "longitude": 77.6483
+        },
+        "stop_4": {
+          "name": "Polytechnic Main Gate",
+          "order": 4,
+          "minutesFromStart": 38,
+          "latitude": 13.0344,
+          "longitude": 77.6558
+        }
+      }
+    }
+  }
+}
